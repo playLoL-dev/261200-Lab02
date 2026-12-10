@@ -34,6 +34,7 @@ public class Book {
         System.out.println("DISCOUNT: " + discount_per + "%");
         if(discount_per > 0 && discount_per < 100){
             this.price = this.price * (1 - discount_per/100 );
+            System.out.println("NEW PRICE: " + this.price);
         } else {
             System.out.println("ERROR! YOU CAN'T UPDATE PRICE!");
         }
